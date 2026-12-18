@@ -40,10 +40,10 @@ export function createView(h) {
     const nav = el('nav','',navigation.map(([id,name])=>
       btn(name,()=>m.navigate(id),s.page===id?'active':'',icon(id,17),name)));
     const header = el('header','',
-      btn('VinciSkin 首页',()=>m.navigate('gallery'),'brand',
+      btn('SkinForge 首页',()=>m.navigate('gallery'),'brand',
         h('svg',{width:31,height:31,viewBox:'0 0 32 32',fill:'currentColor','aria-hidden':true},
           h('path',{d:'M0 4h7l10 18-3.5 6z M13 4h6l2.6 5.1L25 4h7L20 24 16.7 18 18.5 15z'})),
-        span('word','VinciSkin'),span('lite','LITE')),
+        span('word','SkinForge'),span('lite','v1.0')),
       nav,div('spacer'),
       btn('搜索英雄',()=>m.patch({picker:true}),'switch-hero',icon('search',17),span('optional','搜索英雄'),el('kbd','','/')),
       span('connection '+(s.watch.lcuConnected?'online':''),span('dot'),

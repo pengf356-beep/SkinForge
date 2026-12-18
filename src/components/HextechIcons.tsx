@@ -1,15 +1,15 @@
 import type { SVGProps } from "react";
 
-export function VinciCrestIcon(props: SVGProps<SVGSVGElement>) {
+export function SkinForgeCrestIcon(props: SVGProps<SVGSVGElement>) {
   return (
     <svg viewBox="0 0 28 28" fill="none" aria-hidden="true" {...props}>
       <defs>
-        <linearGradient id="vinci-gold-grad" x1="4" y1="2" x2="24" y2="26" gradientUnits="userSpaceOnUse">
+        <linearGradient id="skinforge-gold-grad" x1="4" y1="2" x2="24" y2="26" gradientUnits="userSpaceOnUse">
           <stop offset="0%" stopColor="#FBF3DB" />
           <stop offset="48%" stopColor="#D4AF5F" />
           <stop offset="100%" stopColor="#8F6B23" />
         </linearGradient>
-        <linearGradient id="vinci-cyan-grad" x1="9" y1="7" x2="19" y2="21" gradientUnits="userSpaceOnUse">
+        <linearGradient id="skinforge-cyan-grad" x1="9" y1="7" x2="19" y2="21" gradientUnits="userSpaceOnUse">
           <stop offset="0%" stopColor="#B6F6FC" />
           <stop offset="100%" stopColor="#0AC8B9" />
         </linearGradient>
@@ -18,22 +18,22 @@ export function VinciCrestIcon(props: SVGProps<SVGSVGElement>) {
       <path
         d="M14 2L24.5 7.2V16.6C24.5 21.4 19.9 24.9 14 26.5C8.1 24.9 3.5 21.4 3.5 16.6V7.2L14 2Z"
         fill="#0B111D"
-        stroke="url(#vinci-gold-grad)"
+        stroke="url(#skinforge-gold-grad)"
         strokeWidth="1.5"
       />
       {/* Inner Bevel Chevron */}
       <path
         d="M14 5.2L21.3 8.8V16C21.3 19.4 18.1 22.1 14 23.4C9.9 22.1 6.7 19.4 6.7 16V8.8L14 5.2Z"
-        stroke="url(#vinci-gold-grad)"
+        stroke="url(#skinforge-gold-grad)"
         strokeOpacity="0.45"
         strokeWidth="0.9"
       />
       {/* Arcane Hextech Crystal Core */}
       <path
         d="M14 8.2L18.2 13.8L14 19.8L9.8 13.8L14 8.2Z"
-        fill="url(#vinci-cyan-grad)"
+        fill="url(#skinforge-cyan-grad)"
         fillOpacity="0.24"
-        stroke="url(#vinci-cyan-grad)"
+        stroke="url(#skinforge-cyan-grad)"
         strokeWidth="1.25"
       />
       <circle cx="14" cy="13.9" r="1.55" fill="#CCFBF1" />

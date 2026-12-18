@@ -1,7 +1,7 @@
 [package]
-name = "vinciskin-lite"
+name = "skinforge"
 version = "1.0.0"
-description = "Lightweight personal CN League of Legends skin swapper"
+description = "SkinForge - Lightweight CN League of Legends skin gallery, builds & tier list desktop app"
 edition = "2021"
 
 [build-dependencies]

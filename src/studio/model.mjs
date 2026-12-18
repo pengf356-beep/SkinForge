@@ -5,7 +5,7 @@ export function createStudio(services) {
   const queries = createQueries();
   let disposed = false, stopWatch, timer, poll, eventRevision = 0;
   let favorites = [];
-  try { favorites = JSON.parse(services.storage?.getItem('vinci:favorites') || '[]'); } catch {}
+  try { favorites = JSON.parse(services.storage?.getItem('skinforge:favorites') || '[]'); } catch {}
   const listeners = new Set();
   let state = {
     demo, page:'gallery', compact:false, pure:false, picker:false,
@@ -110,7 +110,7 @@ export function createStudio(services) {
     if (!favorites.delete(group.skinId)) favorites.add(group.skinId);
     patch({favorites});
     if (state.quality === 'fav') filter('fav');
-    try { services.storage?.setItem('vinci:favorites', JSON.stringify([...favorites])); }
+    try { services.storage?.setItem('skinforge:favorites', JSON.stringify([...favorites])); }
     catch { note('收藏只在本次会话中生效'); }
   }
   function step(n, variant=false) {
@@ -210,7 +210,7 @@ export function createStudio(services) {
           const ids = [...r.primaryRuneIds,...r.secondaryRuneIds,...r.statModIds];
           if (ids.length !== 9 || ids.some(id=>!Number.isSafeInteger(id) || id<=0)) throw Error('符文数据不完整');
           const key = statics?.runes[ids[0]]?.name ?? '推荐';
-          await api.applyRunePage({name:'[Vinci] '+hero.name+'·'+laneLabel+' '+key,
+          await api.applyRunePage({name:'[SkinForge] '+hero.name+'·'+laneLabel+' '+key,
             primaryStyleId:r.primaryStyleId, subStyleId:r.subStyleId, selectedPerkIds:ids});
           completed.push('符文');
         }

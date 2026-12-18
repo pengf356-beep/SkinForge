@@ -23,7 +23,7 @@ const PERKS_PAGES: &str = "/lol-perks/v1/pages";
 const PERKS_INVENTORY: &str = "/lol-perks/v1/inventory";
 const PERKS_CURRENT_PAGE: &str = "/lol-perks/v1/currentpage";
 const CURRENT_SUMMONER: &str = "/lol-summoner/v1/current-summoner";
-const VINCI_RUNE_PREFIX: &str = "[Vinci]";
+const SKINFORGE_RUNE_PREFIX: &str = "[SkinForge]";
 
 #[derive(Debug, Clone)]
 pub struct Endpoint {
@@ -400,13 +400,13 @@ pub fn apply_rune_page(endpoint: &Endpoint, req: &RuneApplyRequest) -> AppResult
         .filter(|p| p.get("isDeletable").and_then(Value::as_bool) == Some(true))
         .collect();
 
-    // Reuse our dedicated [Vinci] slot first; otherwise if slots are full, replace current/last deletable page.
+    // Reuse our dedicated [SkinForge] slot first; otherwise if slots are full, replace current/last deletable page.
     let page_to_delete = deletable_pages
         .iter()
         .find(|p| {
             p.get("name")
                 .and_then(Value::as_str)
-                .is_some_and(|n| n.starts_with(VINCI_RUNE_PREFIX))
+                .is_some_and(|n| n.starts_with(SKINFORGE_RUNE_PREFIX))
         })
         .copied()
         .or_else(|| {
@@ -428,10 +428,10 @@ pub fn apply_rune_page(endpoint: &Endpoint, req: &RuneApplyRequest) -> AppResult
         }
     }
 
-    let final_name = if req.name.starts_with(VINCI_RUNE_PREFIX) {
+    let final_name = if req.name.starts_with(SKINFORGE_RUNE_PREFIX) {
         req.name.clone()
     } else {
-        format!("{VINCI_RUNE_PREFIX} {}", req.name)
+        format!("{SKINFORGE_RUNE_PREFIX} {}", req.name)
     };
 
     let payload = json!({
@@ -520,9 +520,9 @@ pub fn apply_item_set(
         })
     });
 
-    let uid = format!("vinciskin-itemset-{}", req.champion_id);
+    let uid = format!("skinforge-itemset-{}", req.champion_id);
     let title = format!(
-        "[Vinci] {} · {} ({})",
+        "[SkinForge] {} · {} ({})",
         req.champion_name, req.lane_label, req.source_label
     );
 

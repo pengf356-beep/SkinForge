@@ -286,7 +286,7 @@ fn main() {
             let menu = Menu::with_items(app, &[&show_item, &quit_item])?;
 
             let mut tray = TrayIconBuilder::new()
-                .tooltip("VinciSkin Lite")
+                .tooltip("SkinForge v1.0")
                 .menu(&menu)
                 .show_menu_on_left_click(false)
                 .on_menu_event(|app, event| match event.id.as_ref() {
@@ -350,5 +350,5 @@ fn main() {
             set_window_mode,
         ])
         .run(tauri::generate_context!())
-        .expect("error while running VinciSkin Lite");
+        .expect("error while running SkinForge");
 }

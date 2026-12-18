@@ -1,8 +1,8 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "VinciSkin Lite",
+  "productName": "SkinForge",
   "version": "1.0.0",
-  "identifier": "com.vinciskin.lite",
+  "identifier": "com.skinforge.app",
   "build": {
     "beforeDevCommand": "npm run dev",
     "devUrl": "http://localhost:5173",
@@ -13,7 +13,7 @@
     "windows": [
       {
         "label": "main",
-        "title": "VinciSkin Lite v1.0 — 国服极简换肤",
+        "title": "SkinForge v1.0 — 国服极简换肤",
         "width": 1180,
         "height": 750,
         "minWidth": 280,

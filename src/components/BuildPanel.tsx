@@ -192,7 +192,7 @@ export function BuildPanel({
       ...activeRune.statModIds,
     ];
     const keystoneName = runeInfo(activeRune.primaryRuneIds[0])?.name ?? "推荐符文";
-    const pageName = `[Vinci] ${hero.name}·${laneLabel} (${keystoneName})`;
+    const pageName = `[SkinForge] ${hero.name}·${laneLabel} (${keystoneName})`;
     const res = await api.applyRunePage({
       name: pageName,
       primaryStyleId: activeRune.primaryStyleId,

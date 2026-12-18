@@ -8,11 +8,11 @@ use serde::Serialize;
 
 use crate::error::{AppError, AppResult};
 
-pub const LOADER_EXE_NAME: &str = "vinciskin-inj.exe";
+pub const LOADER_EXE_NAME: &str = "skinforge-inj.exe";
 pub const LOADER_DLL_NAME: &str = "cslol-dll-legacy.dll";
 const LEGACY_LOADER_EXE_NAME: &str = "cslol-inj.exe";
 
-const EMBEDDED_LOADER_EXE: &[u8] = include_bytes!("../resources/vinciskin-inj.exe");
+const EMBEDDED_LOADER_EXE: &[u8] = include_bytes!("../resources/skinforge-inj.exe");
 const EMBEDDED_LOADER_DLL: &[u8] = include_bytes!("../resources/cslol-dll-legacy.dll");
 
 #[derive(Debug, Clone, Default, Serialize)]

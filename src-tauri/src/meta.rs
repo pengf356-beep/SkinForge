@@ -1251,7 +1251,7 @@ mod tests {
     #[test]
     #[ignore = "live network smoke test"]
     fn live_smoke_opgg_and_static_meta() {
-        let tmp = std::env::temp_dir().join("vinciskin_lite_meta_smoke");
+        let tmp = std::env::temp_dir().join("skinforge_meta_smoke");
         let _ = fs::remove_dir_all(&tmp);
         let assets = get_static_meta(&tmp, true).expect("static meta loads");
         assert!(assets.runes.contains_key(&8112), "Electrocute missing");

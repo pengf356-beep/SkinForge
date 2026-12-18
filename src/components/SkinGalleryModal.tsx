@@ -86,7 +86,7 @@ export function SkinGalleryModal({
         if (e.target === e.currentTarget) onClose();
       }}
     >
-      <div className="animate-vinci-modal flex h-[min(690px,91vh)] w-[min(960px,95vw)] flex-col overflow-hidden rounded-2xl border border-[#c89b3c]/35 bg-[#090d16] shadow-[0_28px_80px_-12px_rgba(0,0,0,0.92),0_0_40px_-12px_rgba(200,155,60,0.22)]">
+      <div className="flex h-[min(690px,91vh)] w-[min(960px,95vw)] flex-col overflow-hidden rounded-2xl border border-[#c89b3c]/35 bg-[#090d16] shadow-[0_28px_80px_-12px_rgba(0,0,0,0.92),0_0_40px_-12px_rgba(200,155,60,0.22)]">
         {/* Top Theater Header */}
         <div className="relative z-10 flex items-center justify-between border-b border-white/[0.07] bg-[#0d1320]/95 px-5 py-3.5">
           <div className="flex min-w-0 items-center gap-2.5">

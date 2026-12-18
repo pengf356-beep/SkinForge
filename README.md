@@ -1,4 +1,4 @@
-# VinciSkin Lite v1.0
+# SkinForge v1.0
 
 ![Version](https://img.shields.io/badge/version-1.0-c89b3c)
 ![Platform](https://img.shields.io/badge/platform-Windows-lightgrey)

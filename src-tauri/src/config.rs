@@ -139,10 +139,10 @@ pub fn require_game_dir(config: &AppConfig) -> AppResult<PathBuf> {
 }
 
 pub fn detect_league_path() -> Option<PathBuf> {
-    // 1. Reuse existing VinciSkin settings if present on this machine.
+    // 1. Reuse existing SkinForge settings if present on this machine.
     if let Ok(appdata) = std::env::var("APPDATA") {
         let old = PathBuf::from(&appdata)
-            .join("com.vinciskin.app")
+            .join("com.skinforge.app")
             .join("settings.json");
         if let Ok(text) = fs::read_to_string(old) {
             if let Ok(val) = serde_json::from_str::<serde_json::Value>(&text) {

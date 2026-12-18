@@ -14,7 +14,7 @@ use crate::error::{AppError, AppResult};
 const BASE: &str = "https://game.gtimg.cn";
 const IMAGE_PREFIX: &str = "https://game.gtimg.cn/images/lol/act/img/";
 const HERO_LIST_URL: &str = "https://game.gtimg.cn/images/lol/act/img/js/heroList/hero_list.js";
-const USER_AGENT: &str = concat!("vinciskin-lite/", env!("CARGO_PKG_VERSION"));
+const USER_AGENT: &str = concat!("skinforge/", env!("CARGO_PKG_VERSION"));
 
 const MEM_TTL: Duration = Duration::from_secs(30 * 60);
 const DISK_TTL: Duration = Duration::from_secs(24 * 60 * 60);

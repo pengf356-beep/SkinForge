@@ -499,7 +499,7 @@ export function App() {
       const ksName =
         staticMeta?.runes[String(topRune.primaryRuneIds[0])]?.name ?? "推荐符文";
       await api.applyRunePage({
-        name: `[Vinci] ${pickedHero.name}·${laneTxt} (${ksName})`,
+        name: `[SkinForge] ${pickedHero.name}·${laneTxt} (${ksName})`,
         primaryStyleId: topRune.primaryStyleId,
         subStyleId: topRune.subStyleId,
         selectedPerkIds: [
