@@ -1,0 +1,23 @@
+# Dependencies & frontend build
+node_modules/
+dist/
+
+# Rust / Tauri build artifacts
+src-tauri/target/
+
+# Prebuilt root binaries (keep src-tauri/resources/)
+/VinciSkinLite.exe
+/WebView2Loader.dll
+*.msi
+*.nsis
+
+# Logs & local env
+*.log
+.env
+.env.*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
